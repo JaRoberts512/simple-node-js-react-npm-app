@@ -8,7 +8,7 @@ pipeline {
         }
         stage('Test') {
             steps {
-                sh './jenkins/scripts/tests.sh'
+                sh './jenkins/scripts/test.sh'
             }
         }
     }
